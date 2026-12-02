@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Apollo.OpenApiClient.Models
 {
     /// <summary>
-    /// Machine-readable detail for an error that uses the new format, returned alongside the endpoint&apos;s existing error fields. The legacy error fields at the root level (`error`, `error_code`, `message`, etc) are removed on 2027-02-16, after which `error_details` is the only error payload. Some errors already return `error_details` on its own.
+    /// Machine-readable detail for an error that uses the new format. Read `error_details.code` to handle the error. Until 2027-02-16, most of these errors also return deprecated root-level fields (`error`, `error_code`, `message`, etc) and a `deprecation` object that names them. The examples in this reference leave them out. After 2027-02-16, `error_details` is the only error payload. For every code, see https://docs.apollo.io/reference/error-codes.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ErrorDetails : IAdditionalDataHolder, IParsable
@@ -40,7 +40,7 @@ namespace Soenneker.Apollo.OpenApiClient.Models
         public string Code { get => _explicitNullValueCode; set { _explicitNullValueCode = value; AdditionalData?.Remove("code"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("code"); else _explicitNullProperties?.Remove("code"); } }
         private string _explicitNullValueCode = default!;
 #endif
-        /// <summary>Values from your request that explain the refusal. Each entry is an object rather than a bare value, so read `context.&lt;key&gt;.value`. Absent when the error needs no context.</summary>
+        /// <summary>Values from your request that explain the refusal. Each entry is an object rather than a bare value, so read `context.&lt;key&gt;.value`. An empty object (`{}`) when the error needs no context.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Apollo.OpenApiClient.Models.ErrorDetailsContextProperty? Context { get => _explicitNullValueContext; set { _explicitNullValueContext = value; AdditionalData?.Remove("context"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("context"); else _explicitNullProperties?.Remove("context"); } }

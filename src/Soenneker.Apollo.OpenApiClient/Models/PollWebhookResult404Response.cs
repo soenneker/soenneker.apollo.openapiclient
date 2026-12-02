@@ -20,18 +20,32 @@ namespace Soenneker.Apollo.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("error_code") is null) { _explicitNullValueErrorCode = default!; _explicitNullProperties?.Remove("error_code"); }
             else if (parseNode.GetChildNode("error_code") is { } nullNodeErrorCode && nullNodeErrorCode.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ErrorCode = null;
+            if (parseNode.GetChildNode("error_details") is null) { _explicitNullValueErrorDetails = default!; _explicitNullProperties?.Remove("error_details"); }
+            else if (parseNode.GetChildNode("error_details") is { } nullNodeErrorDetails && nullNodeErrorDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ErrorDetails = null;
             if (parseNode.GetChildNode("retry_after_seconds") is null) { _explicitNullValueRetryAfterSeconds = default!; _explicitNullProperties?.Remove("retry_after_seconds"); }
             else if (parseNode.GetChildNode("retry_after_seconds") is { } nullNodeRetryAfterSeconds && nullNodeRetryAfterSeconds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RetryAfterSeconds = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Machine-readable error code. &lt;code&gt;result_pending&lt;/code&gt; means the enrichment is still processing — wait &lt;code&gt;retry_after_seconds&lt;/code&gt; and poll again. &lt;code&gt;request_id_unknown&lt;/code&gt; means the &lt;code&gt;request_id&lt;/code&gt; is not recognized, usually because it was mistyped or never issued — do not retry.</summary>
+        /// <summary>Legacy error field. Removed on 2027-02-16, after which `error_details` is the only error payload.</summary>
+        [Obsolete("")]
         public global::Soenneker.Apollo.OpenApiClient.Models.PollWebhookResult404ResponseErrorCode? ErrorCode { get => _explicitNullValueErrorCode; set { _explicitNullValueErrorCode = value; AdditionalData?.Remove("error_code"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("error_code"); else _explicitNullProperties?.Remove("error_code"); } }
         private global::Soenneker.Apollo.OpenApiClient.Models.PollWebhookResult404ResponseErrorCode? _explicitNullValueErrorCode = default!;
+        /// <summary>Machine-readable detail for an error that uses the new format. Read `error_details.code` to handle the error. Until 2027-02-16, most of these errors also return deprecated root-level fields (`error`, `error_code`, `message`, etc) and a `deprecation` object that names them. The examples in this reference leave them out. After 2027-02-16, `error_details` is the only error payload. For every code, see https://docs.apollo.io/reference/error-codes.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Apollo.OpenApiClient.Models.ErrorDetails? ErrorDetails { get => _explicitNullValueErrorDetails; set { _explicitNullValueErrorDetails = value; AdditionalData?.Remove("error_details"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("error_details"); else _explicitNullProperties?.Remove("error_details"); } }
+        private global::Soenneker.Apollo.OpenApiClient.Models.ErrorDetails? _explicitNullValueErrorDetails = default!;
+#nullable restore
+#else
+        public global::Soenneker.Apollo.OpenApiClient.Models.ErrorDetails ErrorDetails { get => _explicitNullValueErrorDetails; set { _explicitNullValueErrorDetails = value; AdditionalData?.Remove("error_details"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("error_details"); else _explicitNullProperties?.Remove("error_details"); } }
+        private global::Soenneker.Apollo.OpenApiClient.Models.ErrorDetails _explicitNullValueErrorDetails = default!;
+#endif
         /// <summary>The primary error message.</summary>
         public override string Message { get => base.Message; }
-        /// <summary>Present only when &lt;code&gt;error_code&lt;/code&gt; is &lt;code&gt;result_pending&lt;/code&gt;. The number of seconds to wait before polling again. This value does not guarantee that phone or email enrichment results will be available after that time.</summary>
+        /// <summary>Legacy error field. Removed on 2027-02-16, after which `error_details` is the only error payload.</summary>
+        [Obsolete("")]
         public int? RetryAfterSeconds { get => _explicitNullValueRetryAfterSeconds; set { _explicitNullValueRetryAfterSeconds = value; AdditionalData?.Remove("retry_after_seconds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("retry_after_seconds"); else _explicitNullProperties?.Remove("retry_after_seconds"); } }
         private int? _explicitNullValueRetryAfterSeconds = default!;
         /// <summary>
@@ -60,6 +74,7 @@ namespace Soenneker.Apollo.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "error_code", n => { var parsed = n.GetEnumValue<global::Soenneker.Apollo.OpenApiClient.Models.PollWebhookResult404ResponseErrorCode>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueErrorCode = default; _explicitNullProperties?.Remove("error_code"); AdditionalData["error_code"] = unknown; } else { ErrorCode = parsed; AdditionalData.Remove("error_code"); } } },
+                { "error_details", n => { ErrorDetails = n.GetObjectValue<global::Soenneker.Apollo.OpenApiClient.Models.ErrorDetails>(global::Soenneker.Apollo.OpenApiClient.Models.ErrorDetails.CreateFromDiscriminatorValue); } },
                 { "retry_after_seconds", n => { RetryAfterSeconds = n.GetIntValue(); } },
             };
         }
@@ -71,6 +86,7 @@ namespace Soenneker.Apollo.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteEnumValue<global::Soenneker.Apollo.OpenApiClient.Models.PollWebhookResult404ResponseErrorCode>("error_code", ErrorCode);
+            writer.WriteObjectValue<global::Soenneker.Apollo.OpenApiClient.Models.ErrorDetails>("error_details", ErrorDetails);
             writer.WriteIntValue("retry_after_seconds", RetryAfterSeconds);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);

@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Apollo.OpenApiClient.Models
 {
     /// <summary>
-    /// Values from your request that explain the refusal. Each entry is an object rather than a bare value, so read `context.&lt;key&gt;.value`. Absent when the error needs no context.
+    /// Values from your request that explain the refusal. Each entry is an object rather than a bare value, so read `context.&lt;key&gt;.value`. An empty object (`{}`) when the error needs no context.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ErrorDetailsContextProperty : IAdditionalDataHolder, IParsable

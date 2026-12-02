@@ -3,8 +3,9 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.Apollo.OpenApiClient.Models
 {
-    /// <summary>Machine-readable error code. &lt;code&gt;invalid_request_id&lt;/code&gt; means the &lt;code&gt;request_id&lt;/code&gt; was not a valid signed 64-bit integer.</summary>
+    /// <summary>Legacy error field. Removed on 2027-02-16, after which `error_details` is the only error payload.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
+    [Obsolete("")]
     public enum InvalidRequestIdErrorCode
     {
         [EnumMember(Value = "invalid_request_id")]

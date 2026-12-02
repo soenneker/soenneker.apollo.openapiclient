@@ -18,14 +18,24 @@ namespace Soenneker.Apollo.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("deleted_contact_ids") is null) { _explicitNullValueDeletedContactIds = default!; _explicitNullProperties?.Remove("deleted_contact_ids"); }
+            else if (parseNode.GetChildNode("deleted_contact_ids") is { } nullNodeDeletedContactIds && nullNodeDeletedContactIds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DeletedContactIds = null;
             if (parseNode.GetChildNode("error") is null) { _explicitNullValueError = default!; _explicitNullProperties?.Remove("error"); }
             else if (parseNode.GetChildNode("error") is { } nullNodeError && nullNodeError.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Error = null;
-            if (parseNode.GetChildNode("error_details") is null) { _explicitNullValueErrorDetails = default!; _explicitNullProperties?.Remove("error_details"); }
-            else if (parseNode.GetChildNode("error_details") is { } nullNodeErrorDetails && nullNodeErrorDetails.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ErrorDetails = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>The IDs of the requested contacts that are deleted. Returned only when every requested contact is deleted.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<string>? DeletedContactIds { get => _explicitNullValueDeletedContactIds; set { _explicitNullValueDeletedContactIds = value; AdditionalData?.Remove("deleted_contact_ids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("deleted_contact_ids"); else _explicitNullProperties?.Remove("deleted_contact_ids"); } }
+        private List<string>? _explicitNullValueDeletedContactIds = default!;
+#nullable restore
+#else
+        public List<string> DeletedContactIds { get => _explicitNullValueDeletedContactIds; set { _explicitNullValueDeletedContactIds = value; AdditionalData?.Remove("deleted_contact_ids"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("deleted_contact_ids"); else _explicitNullProperties?.Remove("deleted_contact_ids"); } }
+        private List<string> _explicitNullValueDeletedContactIds = default!;
+#endif
         /// <summary>The error property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -35,16 +45,6 @@ namespace Soenneker.Apollo.OpenApiClient.Models
 #else
         public string Error { get => _explicitNullValueError; set { _explicitNullValueError = value; AdditionalData?.Remove("error"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("error"); else _explicitNullProperties?.Remove("error"); } }
         private string _explicitNullValueError = default!;
-#endif
-        /// <summary>The error_details property</summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-        public global::Soenneker.Apollo.OpenApiClient.Models.BulkUpdateContacts422ResponseErrorDetails? ErrorDetails { get => _explicitNullValueErrorDetails; set { _explicitNullValueErrorDetails = value; AdditionalData?.Remove("error_details"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("error_details"); else _explicitNullProperties?.Remove("error_details"); } }
-        private global::Soenneker.Apollo.OpenApiClient.Models.BulkUpdateContacts422ResponseErrorDetails? _explicitNullValueErrorDetails = default!;
-#nullable restore
-#else
-        public global::Soenneker.Apollo.OpenApiClient.Models.BulkUpdateContacts422ResponseErrorDetails ErrorDetails { get => _explicitNullValueErrorDetails; set { _explicitNullValueErrorDetails = value; AdditionalData?.Remove("error_details"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("error_details"); else _explicitNullProperties?.Remove("error_details"); } }
-        private global::Soenneker.Apollo.OpenApiClient.Models.BulkUpdateContacts422ResponseErrorDetails _explicitNullValueErrorDetails = default!;
 #endif
         /// <summary>The primary error message.</summary>
         public override string Message { get => base.Message; }
@@ -73,8 +73,8 @@ namespace Soenneker.Apollo.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
+                { "deleted_contact_ids", n => { DeletedContactIds = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "error", n => { Error = n.GetStringValue(); } },
-                { "error_details", n => { ErrorDetails = n.GetObjectValue<global::Soenneker.Apollo.OpenApiClient.Models.BulkUpdateContacts422ResponseErrorDetails>(global::Soenneker.Apollo.OpenApiClient.Models.BulkUpdateContacts422ResponseErrorDetails.CreateFromDiscriminatorValue); } },
             };
         }
         /// <summary>
@@ -84,8 +84,8 @@ namespace Soenneker.Apollo.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteCollectionOfPrimitiveValues<string>("deleted_contact_ids", DeletedContactIds);
             writer.WriteStringValue("error", Error);
-            writer.WriteObjectValue<global::Soenneker.Apollo.OpenApiClient.Models.BulkUpdateContacts422ResponseErrorDetails>("error_details", ErrorDetails);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }
