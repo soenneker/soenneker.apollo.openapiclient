@@ -3,8 +3,9 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.Apollo.OpenApiClient.Models
 {
-    /// <summary>Machine-readable error code. &lt;code&gt;result_pending&lt;/code&gt; means the enrichment is still processing — wait &lt;code&gt;retry_after_seconds&lt;/code&gt; and poll again. &lt;code&gt;request_id_unknown&lt;/code&gt; means the &lt;code&gt;request_id&lt;/code&gt; is not recognized, usually because it was mistyped or never issued — do not retry.</summary>
+    /// <summary>Legacy error field. Removed on 2027-02-16, after which `error_details` is the only error payload.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
+    [Obsolete("")]
     public enum PollWebhookResult404ResponseErrorCode
     {
         [EnumMember(Value = "result_pending")]

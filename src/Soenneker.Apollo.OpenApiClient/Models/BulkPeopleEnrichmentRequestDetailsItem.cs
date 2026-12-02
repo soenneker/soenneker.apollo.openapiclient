@@ -79,7 +79,7 @@ namespace Soenneker.Apollo.OpenApiClient.Models
         public string HashedEmail { get => _explicitNullValueHashedEmail; set { _explicitNullValueHashedEmail = value; AdditionalData?.Remove("hashed_email"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("hashed_email"); else _explicitNullProperties?.Remove("hashed_email"); } }
         private string _explicitNullValueHashedEmail = default!;
 #endif
-        /// <summary>The Apollo ID for the person. Each person in the Apollo database is assigned a unique ID. &lt;br&gt;&lt;br&gt;To find IDs, call the &lt;a href=&quot;https://docs.apollo.io/reference/people-api-search&quot; target=&quot;_blank&quot;&gt;people API search endpoint&lt;/a&gt; and identify the values for `person_id`. &lt;br&gt;&lt;br&gt;Example: `587cf802f65125cad923a266`</summary>
+        /// <summary>The Apollo ID for the person. Each person in the Apollo database is assigned a unique ID. &lt;br&gt;&lt;br&gt;To find IDs, call the &lt;a href=&quot;https://docs.apollo.io/reference/people-api-search&quot; target=&quot;_blank&quot;&gt;people search endpoint&lt;/a&gt; and identify the values for `person_id`. &lt;br&gt;&lt;br&gt;Example: `587cf802f65125cad923a266`</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
