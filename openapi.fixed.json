@@ -674,7 +674,6 @@
                         "email_status": "verified",
                         "photo_url": "https://media.licdn.com/dms/image/v2/D5603AQH9vR4tY2wP7k/profile-displayphoto-shrink_200_200",
                         "twitter_url": null,
-                        "github_url": null,
                         "facebook_url": null,
                         "extrapolated_email_confidence": null,
                         "headline": "Founder \u0026 CEO at Northstar Analytics",
@@ -1518,7 +1517,6 @@
                           "email_status": "verified",
                           "photo_url": "https://media.example.com/photos/marcus-ellery.jpg",
                           "twitter_url": null,
-                          "github_url": null,
                           "facebook_url": null,
                           "extrapolated_email_confidence": null,
                           "headline": "VP of Sales Operations at Apollo",
@@ -1792,7 +1790,6 @@
                           "email_status": "verified",
                           "photo_url": "https://media.example.com/photos/brian-calderwood.jpg",
                           "twitter_url": null,
-                          "github_url": null,
                           "facebook_url": null,
                           "extrapolated_email_confidence": null,
                           "headline": "VP @ Apollo.io | Publisher at Backlit Comics",
@@ -2198,7 +2195,6 @@
                           "email_status": "verified",
                           "photo_url": "https://media.example.com/photos/nadia-calloway.jpg",
                           "twitter_url": null,
-                          "github_url": null,
                           "facebook_url": null,
                           "extrapolated_email_confidence": null,
                           "headline": "Product Marketing Leader at Apollo.io, formerly @ Gainsight, Marketo, Podium",
@@ -13099,7 +13095,6 @@
                           "organization_name": "Example Corp",
                           "photo_url": null,
                           "twitter_url": null,
-                          "github_url": null,
                           "facebook_url": null,
                           "account_id": "612f9d6cd26c290001d9bda0",
                           "owner_id": "66302798d03b9601c7934ebf",
@@ -13300,7 +13295,6 @@
                             "organization_name": "Example Corp",
                             "photo_url": null,
                             "twitter_url": null,
-                            "github_url": null,
                             "facebook_url": null,
                             "account_id": "612f9d6cd26c290001d9bda0",
                             "owner_id": "66302798d03b9601c7934ebf",
@@ -13368,7 +13362,6 @@
                             "organization_name": "Example Corp",
                             "photo_url": null,
                             "twitter_url": null,
-                            "github_url": null,
                             "facebook_url": null,
                             "account_id": "612f9d6cd26c290001d9bda0",
                             "owner_id": "66302798d03b9601c7934ebf",
@@ -21247,7 +21240,7 @@
           "Search"
         ],
         "summary": "Get complete person info",
-        "description": "## Endpoint essentials\n\n**API key access:** \u0060api/v1/people/show\u0060 or \u0060Master API key\u0060\n\n**OAuth scopes:** \u0060person_read\u0060\n\n**Free account access:** Requires an Apollo account registered with a work email address. Additional account eligibility requirements may apply. Paid accounts aren\u0027t affected.\n\n**Credit usage:** \u00601 credit per person\u0060 \u2014 [Learn more about API pricing and credits](https://docs.apollo.io/docs/api-pricing).\n\nUse the get complete person info endpoint to retrieve complete details about a person in the Apollo database, including employment history, location, and the full details of the person\u0027s current company.\n\n### Reading the \u0060email\u0060 field\n\nThis endpoint doesn\u0027t reveal verified emails for people you haven\u0027t saved as contacts. Instead of the address \u2014 and instead of \u0060null\u0060 \u2014 \u0060email\u0060 contains the fixed placeholder \u0060email_not_unlocked@domain.com\u0060, and every unrevealed person returns that same value.\n\nBecause the placeholder is a non-empty string, it passes checks that assume an email is either usable or absent:\n\n* **Truthiness and null checks don\u0027t catch it.** \u0060if (person.email)\u0060 succeeds, so code may treat an unrevealed person as though you have their address.\n\n* **\u0060email\u0060 breaks as a dedupe or upsert key.** Identical placeholders collapse unrelated people into one record.\n\n\u0060email_status\u0060 does **not** distinguish it either: it describes the address Apollo holds internally, so it reads \u0060verified\u0060 even when \u0060email\u0060 is the placeholder. Use it to judge deliverability once you have a real address, not to decide whether you have one. The field only ever returns one of three values \u2014 \u0060verified\u0060, \u0060extrapolated\u0060, or \u0060unavailable\u0060.\n\n**Recommended handling:** compare \u0060email\u0060 against the literal placeholder string and treat a match as \u0022no email available yet\u0022. The response also omits \u0060contact_id\u0060 and \u0060revealed_for_current_team\u0060 for people who aren\u0027t your contacts, which is a useful second signal. To get the real address, call [people enrichment](https://docs.apollo.io/reference/people-enrichment) or [bulk people enrichment](https://docs.apollo.io/reference/bulk-people-enrichment), which never substitute the placeholder.\n\n| Person\u0027s situation | \u0060email\u0060 | \u0060email_status\u0060 |\n| --- | --- | --- |\n| Verified email, not your contact | \u0060email_not_unlocked@domain.com\u0060 | \u0060verified\u0060 |\n| Verified email, already your contact | The contact\u0027s real address | \u0060verified\u0060 |\n| No verified email, but Apollo holds an extrapolated address | The extrapolated address | \u0060extrapolated\u0060 |\n| No email available | \u0060null\u0060 | \u0060unavailable\u0060 |",
+        "description": "## Endpoint essentials\n\n**API key access:** \u0060api/v1/people/show\u0060 or \u0060Master API key\u0060\n\n**OAuth scopes:** \u0060person_read\u0060\n\n**Free account access:** Requires an Apollo account registered with a work email address. Additional account eligibility requirements may apply. Paid accounts aren\u0027t affected.\n\n**Credit usage:** \u00601 credit per person\u0060 \u2014 [Learn more about API pricing and credits](https://docs.apollo.io/docs/api-pricing).\n\nUse the get complete person info endpoint to retrieve complete details about a person in the Apollo database, including employment history, location, and the full details of the person\u0027s current company.\n\n### Reading the \u0060email\u0060 field\n\nThis endpoint doesn\u0027t reveal verified emails for people you haven\u0027t saved as contacts. Instead of the address \u2014 and instead of \u0060null\u0060 \u2014 \u0060email\u0060 contains the fixed placeholder \u0060email_not_unlocked@domain.com\u0060, and every unrevealed person returns that same value.\n\nBecause the placeholder is a non-empty string, it passes checks that assume an email is either usable or absent:\n\n* **Truthiness and null checks don\u0027t catch it.** \u0060if (person.email)\u0060 succeeds, so code may treat an unrevealed person as though you have their address.\n\n* **\u0060email\u0060 breaks as a dedupe or upsert key.** Identical placeholders collapse unrelated people into one record.\n\n\u0060email_status\u0060 does **not** distinguish it either: it describes the address Apollo holds internally, so it reads \u0060verified\u0060 even when \u0060email\u0060 is the placeholder. Use it to judge deliverability once you have a real address, not to decide whether you have one. The field only ever returns one of three values \u2014 \u0060verified\u0060, \u0060extrapolated\u0060, or \u0060unavailable\u0060.\n\n**Recommended handling:** compare \u0060email\u0060 against the literal placeholder string and treat a match as \u0022no email available yet\u0022. The response also omits \u0060contact_id\u0060 and \u0060revealed_for_current_team\u0060 for people who aren\u0027t your contacts, which is a useful second signal. To get the real address, call [people enrichment](https://docs.apollo.io/reference/people-enrichment) or [bulk people enrichment](https://docs.apollo.io/reference/bulk-people-enrichment), which never substitute the placeholder.\n\n| Person\u0027s situation | \u0060email\u0060 | \u0060email_status\u0060 |\n| --- | --- | --- |\n| Verified email, not your contact | \u0060email_not_unlocked@domain.com\u0060 | \u0060verified\u0060 |\n| Verified email, already your contact | The contact\u0027s real address | \u0060verified\u0060 |\n| No verified email, but Apollo holds an extrapolated address | The extrapolated address | \u0060extrapolated\u0060 |\n| No email available | \u0060null\u0060 | \u0060unavailable\u0060 |\n\n### Reading the \u0060linkedin_url\u0060 field\n\n\u0060linkedin_url\u0060 is the URL for the person\u0027s LinkedIn profile. We prioritize the /in/ profile URL when available. Otherwise, we may return a Sales Navigator URL.",
         "operationId": "GetPeopleId",
         "parameters": [
           {
@@ -21282,7 +21275,6 @@
                         "title": "Founder \u0026 CEO",
                         "photo_url": "https://media.sumware.com/photos/ava-ruiz.jpg",
                         "twitter_url": null,
-                        "github_url": null,
                         "facebook_url": null,
                         "extrapolated_email_confidence": null,
                         "headline": "Founder \u0026 CEO at Sumware Software",
@@ -33964,6 +33956,7 @@
           },
           "linkedin_url": {
             "type": "string",
+            "description": "The URL for the person\u0027s LinkedIn profile. We prioritize the /in/ profile URL when available. Otherwise, we may return a Sales Navigator URL.",
             "example": "http://www.linkedin.com/in/jordan-blake-4a7c21"
           },
           "title": {
@@ -33979,7 +33972,6 @@
             "example": "https://media.licdn.com/dms/image/v2/D5603AQH9vR4tY2wP7k/profile-displayphoto-shrink_200_200"
           },
           "twitter_url": {},
-          "github_url": {},
           "facebook_url": {},
           "extrapolated_email_confidence": {
             "type": [
@@ -34216,6 +34208,7 @@
           },
           "linkedin_url": {
             "type": "string",
+            "description": "The URL for the person\u0027s LinkedIn profile. We prioritize the /in/ profile URL when available. Otherwise, we may return a Sales Navigator URL.",
             "example": "http://www.linkedin.com/in/marcus-ellery-4c2b81de"
           },
           "title": {
@@ -34231,7 +34224,6 @@
             "example": "https://media.example.com/photos/marcus-ellery.jpg"
           },
           "twitter_url": {},
-          "github_url": {},
           "facebook_url": {},
           "extrapolated_email_confidence": {
             "type": [
@@ -41922,9 +41914,6 @@
             "type": "string"
           },
           "twitter_url": {
-            "type": "null"
-          },
-          "github_url": {
             "type": "null"
           },
           "facebook_url": {
