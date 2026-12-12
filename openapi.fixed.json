@@ -28726,7 +28726,9 @@
             "deprecated": true
           },
           "skip_alert_dialog": {
-            "type": "boolean"
+            "type": "boolean",
+            "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
+            "deprecated": true
           }
         }
       },
@@ -28785,7 +28787,9 @@
             "deprecated": true
           },
           "skip_alert_dialog": {
-            "type": "boolean"
+            "type": "boolean",
+            "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
+            "deprecated": true
           }
         }
       },
@@ -29245,7 +29249,8 @@
           },
           "error_code": {
             "type": "string",
-            "description": "Returned when the API key does not include this endpoint."
+            "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
+            "deprecated": true
           },
           "error_details": {
             "description": "Machine-readable detail for an error that uses the new format. Read \u0060error_details.code\u0060 to handle the error. Until 2027-02-16, most of these errors also return deprecated root-level fields (\u0060error\u0060, \u0060error_code\u0060, \u0060message\u0060, etc) and a \u0060deprecation\u0060 object that names them. The examples in this reference leave them out. After 2027-02-16, \u0060error_details\u0060 is the only error payload. For every code, see https://docs.apollo.io/reference/error-codes.",

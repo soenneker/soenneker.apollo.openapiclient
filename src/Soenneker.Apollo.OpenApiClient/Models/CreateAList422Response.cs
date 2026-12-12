@@ -51,7 +51,8 @@ namespace Soenneker.Apollo.OpenApiClient.Models
 #endif
         /// <summary>The primary error message.</summary>
         public override string Message { get => base.Message; }
-        /// <summary>The skip_alert_dialog property</summary>
+        /// <summary>Legacy error field. Removed on 2027-02-16, after which `error_details` is the only error payload.</summary>
+        [Obsolete("")]
         public bool? SkipAlertDialog { get => _explicitNullValueSkipAlertDialog; set { _explicitNullValueSkipAlertDialog = value; AdditionalData?.Remove("skip_alert_dialog"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("skip_alert_dialog"); else _explicitNullProperties?.Remove("skip_alert_dialog"); } }
         private bool? _explicitNullValueSkipAlertDialog = default!;
         /// <summary>
