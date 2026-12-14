@@ -21170,6 +21170,405 @@
         }
       }
     },
+    "/website_visitors/domain_aggregates": {
+      "get": {
+        "tags": [
+          "Website Visitors"
+        ],
+        "summary": "Get Website Visitor Domain Aggregates",
+        "description": "\u003Ctable\u003E\n  \u003Cthead\u003E\n    \u003Ctr style=\u0022background-color :#FEFFD9; color:#000000\u0022\u003E\n      \u003Cth colspan=\u00222\u0022 align=\u0022left\u0022\u003EEndpoint essentials\u003C/th\u003E\n    \u003C/tr\u003E\n  \u003C/thead\u003E\n  \u003Ctbody\u003E\n    \u003Ctr\u003E\n      \u003Ctd\u003E\u003Cstrong\u003EAPI key access\u003C/strong\u003E\u003C/td\u003E\n      \u003Ctd\u003E\u003Ccode\u003Eapi/v1/website_visitors/domain_aggregates\u003C/code\u003E or \u003Ccode\u003EMaster API key\u003C/code\u003E\u003C/td\u003E\n    \u003C/tr\u003E\n    \u003Ctr\u003E\n      \u003Ctd\u003E\u003Cstrong\u003EOAuth scopes\u003C/strong\u003E\u003C/td\u003E\n      \u003Ctd\u003E\u003Ccode\u003Ewebsite_visitors_read\u003C/code\u003E\u003C/td\u003E\n    \u003C/tr\u003E\n    \u003Ctr\u003E\n      \u003Ctd\u003E\u003Cstrong\u003ECredit usage\u003C/strong\u003E\u003C/td\u003E\n      \u003Ctd\u003E\u003Ccode\u003E0 credits\u003C/code\u003E\u003Cbr\u003E\u003Ca href=\u0022https://docs.apollo.io/docs/api-pricing\u0022\u003ELearn more about API pricing and credits\u003C/a\u003E.\u003C/td\u003E\n    \u003C/tr\u003E\n    \u003Ctr\u003E\n      \u003Ctd colspan=\u00222\u0022\u003EEach request retrieves existing visitor analytics and consumes 0 credits.\u003C/td\u003E\n    \u003C/tr\u003E\n  \u003C/tbody\u003E\n\u003C/table\u003E\n\n\u003Ca href=\u0022https://knowledge.apollo.io/hc/en-us/articles/26595261473805-Use-Website-Visitors-Data\u0022 target=\u0022_blank\u0022\u003EWebsite visitors\u003C/a\u003E are the companies and people that browse the domains your workspace tracks in Apollo. Use the get website visitor domain aggregates endpoint to retrieve a company\u0027s visit counts, unique visitor counts, visit trends, top pages, and overall intent.\u003Cbr\u003E\u003Cbr\u003EPass the company\u0027s \u003Ccode\u003Eorganization_id\u003C/code\u003E. To find it, use the company\u0027s \u003Ccode\u003Eid\u003C/code\u003E from \u003Ca href=\u0022https://docs.apollo.io/reference/organization-search\u0022\u003Ecompany search\u003C/a\u003E. The company must have computed website visitor data in your workspace; otherwise, the endpoint returns \u003Ccode\u003E404\u003C/code\u003E with \u003Ccode\u003Estats not found\u003C/code\u003E.\u003Cbr\u003E\u003Cbr\u003EUse \u003Ccode\u003Efrom\u003C/code\u003E and \u003Ccode\u003Eto\u003C/code\u003E as integer dates in \u003Ccode\u003EYYYYMMDD\u003C/code\u003E format, for example \u003Ccode\u003E20261101\u003C/code\u003E and \u003Ccode\u003E20261130\u003C/code\u003E. If omitted, \u003Ccode\u003Efrom\u003C/code\u003E defaults to 30 days before today and \u003Ccode\u003Eto\u003C/code\u003E defaults to today. The difference between these dates selects the response mode:\n\n\u003Cul\u003E\n  \u003Cli\u003E\u003Cstrong\u003EUnder 90 days:\u003C/strong\u003E \u003Ccode\u003Edomain\u003C/code\u003E is required. The response returns visit counts, a daily time series, and up to 5 top pages for that domain in the requested date range, including both dates. If the domain has no entry in the company\u0027s stored visitor summary, \u003Ccode\u003Edomain_aggregates\u003C/code\u003E is an empty array.\u003C/li\u003E\n  \u003Cli\u003E\u003Cstrong\u003E90 days or more:\u003C/strong\u003E The response returns the latest stored summary for every domain in the company\u0027s visitor data, including a weekly time series and up to 5 top pages per domain. \u003Ccode\u003Edomain\u003C/code\u003E is ignored. The requested dates select this response mode but do not filter its stored totals or weekly series to that range.\u003C/li\u003E\n\u003C/ul\u003E\n\n\u003Cstrong\u003EDaily aggregation limitation:\u003C/strong\u003E If a company visits multiple tracked domains on the same day, short-range visit totals can include visits to other domains, and the unique visitor counts and daily series can come from another domain. Top pages are filtered to the requested domain.\u003Cbr\u003E\u003Cbr\u003EThe top-level intent and first and last visit dates come from the company\u0027s stored visitor summary in either mode. They are not limited to the requested date range. \u003Ccode\u003Elast_visited_at\u003C/code\u003E and \u003Ccode\u003Efirst_visited_at\u003C/code\u003E can be \u003Ccode\u003Enull\u003C/code\u003E when a date is unavailable.\u003Cbr\u003E\u003Cbr\u003EYour workspace must have website visitors enabled, and the user associated with your API key or OAuth token must have permission to view website visitors. Either restriction returns \u003Ccode\u003E403\u003C/code\u003E.\u003Cbr\u003E\u003Cbr\u003EWhen creating or editing a scoped API key in Apollo Settings, open the \u003Cstrong\u003EAPIs\u003C/strong\u003E tab and select \u003Ccode\u003Eapi/v1/website_visitors/domain_aggregates\u003C/code\u003E. See \u003Ca href=\u0022https://docs.apollo.io/docs/create-api-key\u0022\u003ECreate an API Key\u003C/a\u003E for detailed instructions.",
+        "operationId": "GetWebsiteVisitorDomainAggregates",
+        "parameters": [
+          {
+            "name": "organization_id",
+            "in": "query",
+            "description": "The Apollo ID of the visiting company. Use the company\u0027s \u003Ccode\u003Eid\u003C/code\u003E from \u003Ca href=\u0022https://docs.apollo.io/reference/organization-search\u0022\u003Ecompany search\u003C/a\u003E. The company must have computed website visitor data in your workspace. Example: \u003Ccode\u003E5f7e2b9c8a1d4e0012ab34cd\u003C/code\u003E.",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "domain",
+            "in": "query",
+            "description": "The tracked domain whose visits to retrieve, matching its value in your workspace. Required when the difference between \u003Ccode\u003Efrom\u003C/code\u003E and \u003Ccode\u003Eto\u003C/code\u003E is under 90 days, including when both dates are omitted. Ignored for ranges of 90 days or more, which return every domain in the company\u0027s stored visitor summary. Example: \u003Ccode\u003Eexample.com\u003C/code\u003E.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "from",
+            "in": "query",
+            "description": "The start date in \u003Ccode\u003EYYYYMMDD\u003C/code\u003E format, inclusive for ranges under 90 days. Defaults to 30 days before today. For ranges of 90 days or more, the dates select the stored summary mode and do not filter its results. Example: \u003Ccode\u003E20261101\u003C/code\u003E.",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "description": "The end date in \u003Ccode\u003EYYYYMMDD\u003C/code\u003E format, inclusive for ranges under 90 days. Defaults to today. For ranges of 90 days or more, the dates select the stored summary mode and do not filter its results. Example: \u003Ccode\u003E20261130\u003C/code\u003E.",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Website visitor aggregates for the company.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetWebsiteVisitorDomainAggregates200Response"
+                },
+                "examples": {
+                  "Short range (under 90 days)": {
+                    "value": {
+                      "domain_aggregates": [
+                        {
+                          "domain": "example.com",
+                          "total_visits": 128,
+                          "unique_visitors": 47,
+                          "aggregates": [
+                            {
+                              "date": "2024-03-01",
+                              "count": 12
+                            },
+                            {
+                              "date": "2024-03-02",
+                              "count": 9
+                            },
+                            {
+                              "date": "2024-03-03",
+                              "count": 15
+                            }
+                          ],
+                          "top_paths": [
+                            {
+                              "url": "/pricing",
+                              "total_visits": 34
+                            },
+                            {
+                              "url": "/product",
+                              "total_visits": 21
+                            },
+                            {
+                              "url": "/",
+                              "total_visits": 18
+                            },
+                            {
+                              "url": "/contact",
+                              "total_visits": 11
+                            },
+                            {
+                              "url": "/blog/intent-data",
+                              "total_visits": 7
+                            }
+                          ]
+                        }
+                      ],
+                      "intent": "high",
+                      "last_visited_at": "2024-03-31",
+                      "first_visited_at": 20240101,
+                      "organization_id": "5f7e2b9c8a1d4e0012ab34cd",
+                      "team_id": "5e9c1f2a7b3d4c0011ef56ab",
+                      "updated_at": "2024-04-01T10:15:30.000Z",
+                      "created_at": "2024-01-05T08:00:00.000Z",
+                      "id": "6021a3f5c9e8b70013cd12ef"
+                    }
+                  },
+                  "Long range (90 days or more)": {
+                    "value": {
+                      "domain_aggregates": [
+                        {
+                          "domain": "example.com",
+                          "total_visits": 640,
+                          "unique_visitors": 190,
+                          "aggregates": [
+                            {
+                              "date": "2024-01-01",
+                              "count": 58
+                            },
+                            {
+                              "date": "2024-01-08",
+                              "count": 63
+                            },
+                            {
+                              "date": "2024-01-15",
+                              "count": 49
+                            }
+                          ],
+                          "top_paths": [
+                            {
+                              "url": "/pricing",
+                              "total_visits": 140
+                            },
+                            {
+                              "url": "/",
+                              "total_visits": 96
+                            }
+                          ]
+                        },
+                        {
+                          "domain": "example.org",
+                          "total_visits": 210,
+                          "unique_visitors": 88,
+                          "aggregates": [
+                            {
+                              "date": "2024-01-01",
+                              "count": 20
+                            }
+                          ],
+                          "top_paths": [
+                            {
+                              "url": "/",
+                              "total_visits": 55
+                            }
+                          ]
+                        }
+                      ],
+                      "intent": "medium",
+                      "last_visited_at": "2024-06-28",
+                      "first_visited_at": 20240101,
+                      "organization_id": "5f7e2b9c8a1d4e0012ab34cd",
+                      "team_id": "5e9c1f2a7b3d4c0011ef56ab",
+                      "updated_at": "2024-07-01T10:15:30.000Z",
+                      "created_at": "2024-01-05T08:00:00.000Z",
+                      "id": "6021a3f5c9e8b70013cd12ef"
+                    }
+                  },
+                  "No domains or visit dates": {
+                    "value": {
+                      "domain_aggregates": [],
+                      "intent": "",
+                      "last_visited_at": null,
+                      "first_visited_at": null,
+                      "organization_id": "5f7e2b9c8a1d4e0012ab34cd",
+                      "team_id": "5e9c1f2a7b3d4c0011ef56ab",
+                      "updated_at": "2026-12-01T10:15:30.000Z",
+                      "created_at": "2026-11-01T08:00:00.000Z",
+                      "id": "6021a3f5c9e8b70013cd12ef"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Missing organization_id, or missing domain for a range under 90 days.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetWebsiteVisitorDomainAggregates400Response"
+                },
+                "examples": {
+                  "Missing required parameters": {
+                    "value": {
+                      "error": "Missing one or more required parameters"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Invalid API key or OAuth access token.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetWebsiteVisitorDomainAggregates401Response"
+                },
+                "examples": {
+                  "Check API key": {
+                    "value": {
+                      "error_details": {
+                        "code": "AUTH.AUTHENTICATION.API_KEY_INVALID",
+                        "message": "This API key is not valid.",
+                        "suggestions": [
+                          {
+                            "label": "Send a valid API key in the X-Api-Key header",
+                            "header": "X-Api-Key"
+                          },
+                          {
+                            "label": "Check how to create and send an Apollo API key",
+                            "url": "https://docs.apollo.io/reference/authentication"
+                          }
+                        ],
+                        "context": {}
+                      }
+                    }
+                  },
+                  "Invalid OAuth token": {
+                    "value": {
+                      "error_details": {
+                        "code": "AUTH.AUTHENTICATION.ACCESS_TOKEN_INVALID",
+                        "message": "This access token is invalid, expired or revoked.",
+                        "suggestions": [
+                          {
+                            "label": "Refresh the token, or re-run the OAuth flow"
+                          },
+                          {
+                            "label": "Check how to authenticate against the Apollo API",
+                            "url": "https://docs.apollo.io/reference/authentication"
+                          }
+                        ],
+                        "context": {}
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The API key or token lacks endpoint access, the workspace lacks website visitors access, or the user cannot view website visitors.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetWebsiteVisitorDomainAggregates403Response"
+                },
+                "examples": {
+                  "Endpoint access denied": {
+                    "value": {
+                      "error_details": {
+                        "code": "AUTH.AUTHORIZATION.ENDPOINT_ACCESS_DENIED",
+                        "message": "Your team is not permitted to call this endpoint.",
+                        "suggestions": [
+                          {
+                            "label": "Contact support@apollo.io if you need access to this endpoint",
+                            "url": "https://knowledge.apollo.io"
+                          }
+                        ],
+                        "context": {
+                          "endpoint": {
+                            "value": "api/v1/website_visitors/domain_aggregates",
+                            "description": "The endpoint your request named"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "OAuth scope not granted": {
+                    "value": {
+                      "error_details": {
+                        "code": "AUTH.AUTHORIZATION.ENDPOINT_SCOPE_NOT_GRANTED",
+                        "message": "This access token does not carry the scope this endpoint needs.",
+                        "suggestions": [
+                          {
+                            "label": "Re-authorize requesting the scope this endpoint needs"
+                          }
+                        ],
+                        "context": {
+                          "endpoint": {
+                            "value": "api/v1/website_visitors/domain_aggregates",
+                            "description": "The endpoint your request named"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "Website visitors not enabled": {
+                    "value": {
+                      "error": "Your team does not have access to website visitors"
+                    }
+                  },
+                  "User cannot view website visitors": {
+                    "value": {
+                      "error": "You do not have permission to view website visitors"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No visitor summary for this company in your workspace, or its summary has not been computed.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetWebsiteVisitorDomainAggregates404Response"
+                },
+                "examples": {
+                  "Stats not found": {
+                    "value": {
+                      "error": "stats not found"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "No API key or OAuth access token was supplied.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetWebsiteVisitorDomainAggregates422Response"
+                },
+                "examples": {
+                  "Credentials required": {
+                    "value": {
+                      "error_details": {
+                        "code": "AUTH.AUTHENTICATION.API_KEY_REQUIRED",
+                        "message": "This endpoint needs an API key, and the request did not carry one.",
+                        "suggestions": [
+                          {
+                            "label": "Send your API key in the X-Api-Key header",
+                            "header": "X-Api-Key"
+                          },
+                          {
+                            "label": "Read how to create and send an Apollo API key",
+                            "url": "https://docs.apollo.io/reference/authentication"
+                          }
+                        ],
+                        "context": {}
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "API request rate limit exceeded. Limits depend on your Apollo plan.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetWebsiteVisitorDomainAggregates429Response"
+                },
+                "examples": {
+                  "Too many requests": {
+                    "value": {
+                      "error_details": {
+                        "code": "USAGE.RATE_LIMIT.API_RATE_LIMIT_EXCEEDED",
+                        "message": "You have made more API requests than your plan allows in this time window.",
+                        "suggestions": [
+                          {
+                            "label": "Wait until the rate limit resets, then retry the API request."
+                          },
+                          {
+                            "label": "Check the Apollo Docs to understand API rate limits and how to use response headers to prevent rate-limit errors.",
+                            "url": "https://docs.apollo.io/reference/rate-limits"
+                          }
+                        ],
+                        "context": {
+                          "window": {
+                            "value": "hour",
+                            "description": "The rate limit window that was exhausted, such as \u0022minute\u0022 or \u0022hour\u0022"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/reports/sync_report": {
       "post": {
         "tags": [
@@ -25610,6 +26009,79 @@
           }
         }
       },
+      "GetWebsiteVisitorDomainAggregates200Response": {
+        "type": "object",
+        "properties": {
+          "domain_aggregates": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GetWebsiteVisitorDomainAggregates200ResponseDomainAggregatesItem"
+            },
+            "description": "Contains the matching domain for ranges under 90 days, or every domain in the company\u0027s stored visitor summary for ranges of 90 days or more. Can be empty."
+          },
+          "intent": {
+            "type": [
+              "null",
+              "string"
+            ],
+            "description": "The company\u0027s overall intent from its stored visitor summary, such as high, medium, or low. Returns an empty string when visitor metrics are absent, or null when those metrics have no overall intent. Not filtered to the requested dates."
+          },
+          "last_visited_at": {
+            "type": [
+              "null",
+              "string"
+            ],
+            "description": "The most recent visit date in the stored summary, as YYYY-MM-DD, or null when unavailable. Not filtered to the requested dates.",
+            "format": "date"
+          },
+          "first_visited_at": {
+            "type": [
+              "null",
+              "integer"
+            ],
+            "description": "The first recorded visit date as YYYYMMDD, or null when unavailable. Not filtered to the requested dates.",
+            "format": "int32"
+          },
+          "organization_id": {
+            "type": "string",
+            "description": "The Apollo organization (company) ID the aggregates belong to."
+          },
+          "team_id": {
+            "type": "string",
+            "description": "The Apollo workspace ID that owns the visitor data."
+          },
+          "updated_at": {
+            "type": "string",
+            "description": "When the aggregate record was last updated (ISO 8601).",
+            "format": "date-time"
+          },
+          "created_at": {
+            "type": "string",
+            "description": "When the aggregate record was created (ISO 8601).",
+            "format": "date-time"
+          },
+          "id": {
+            "type": "string",
+            "description": "The unique ID of the intent-signal aggregate record."
+          }
+        }
+      },
+      "GetWebsiteVisitorDomainAggregates400Response": {
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "string"
+          }
+        }
+      },
+      "GetWebsiteVisitorDomainAggregates404Response": {
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "string"
+          }
+        }
+      },
       "SyncReportRequest": {
         "required": [
           "metrics",
@@ -29644,6 +30116,71 @@
           "error_details": {
             "description": "Machine-readable detail for an error that uses the new format. Read \u0060error_details.code\u0060 to handle the error. Until 2027-02-16, most of these errors also return deprecated root-level fields (\u0060error\u0060, \u0060error_code\u0060, \u0060message\u0060, etc) and a \u0060deprecation\u0060 object that names them. The examples in this reference leave them out. After 2027-02-16, \u0060error_details\u0060 is the only error payload. For every code, see https://docs.apollo.io/reference/error-codes.",
             "$ref": "#/components/schemas/ErrorDetails"
+          }
+        }
+      },
+      "GetWebsiteVisitorDomainAggregates401Response": {
+        "type": "object",
+        "properties": {
+          "error_details": {
+            "description": "Machine-readable detail for an error that uses the new format. Read \u0060error_details.code\u0060 to handle the error. Until 2027-02-16, most of these errors also return deprecated root-level fields (\u0060error\u0060, \u0060error_code\u0060, \u0060message\u0060, etc) and a \u0060deprecation\u0060 object that names them. The examples in this reference leave them out. After 2027-02-16, \u0060error_details\u0060 is the only error payload. For every code, see https://docs.apollo.io/reference/error-codes.",
+            "$ref": "#/components/schemas/ErrorDetails"
+          },
+          "error": {
+            "type": "string",
+            "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
+            "deprecated": true
+          },
+          "error_code": {
+            "type": "string",
+            "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
+            "deprecated": true
+          }
+        }
+      },
+      "GetWebsiteVisitorDomainAggregates403Response": {
+        "type": "object",
+        "properties": {
+          "error_details": {
+            "description": "Machine-readable detail for an error that uses the new format. Read \u0060error_details.code\u0060 to handle the error. Until 2027-02-16, most of these errors also return deprecated root-level fields (\u0060error\u0060, \u0060error_code\u0060, \u0060message\u0060, etc) and a \u0060deprecation\u0060 object that names them. The examples in this reference leave them out. After 2027-02-16, \u0060error_details\u0060 is the only error payload. For every code, see https://docs.apollo.io/reference/error-codes.",
+            "$ref": "#/components/schemas/ErrorDetails"
+          },
+          "error": {
+            "type": "string",
+            "description": "A website visitors feature or user permission error. These endpoint-specific errors are not catalogued."
+          },
+          "error_code": {
+            "type": "string",
+            "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
+            "deprecated": true
+          }
+        }
+      },
+      "GetWebsiteVisitorDomainAggregates422Response": {
+        "type": "object",
+        "properties": {
+          "error_details": {
+            "description": "Machine-readable detail for an error that uses the new format. Read \u0060error_details.code\u0060 to handle the error. Until 2027-02-16, most of these errors also return deprecated root-level fields (\u0060error\u0060, \u0060error_code\u0060, \u0060message\u0060, etc) and a \u0060deprecation\u0060 object that names them. The examples in this reference leave them out. After 2027-02-16, \u0060error_details\u0060 is the only error payload. For every code, see https://docs.apollo.io/reference/error-codes.",
+            "$ref": "#/components/schemas/ErrorDetails"
+          },
+          "error": {
+            "type": "string",
+            "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
+            "deprecated": true
+          }
+        }
+      },
+      "GetWebsiteVisitorDomainAggregates429Response": {
+        "type": "object",
+        "properties": {
+          "error_details": {
+            "description": "Machine-readable detail for an error that uses the new format. Read \u0060error_details.code\u0060 to handle the error. Until 2027-02-16, most of these errors also return deprecated root-level fields (\u0060error\u0060, \u0060error_code\u0060, \u0060message\u0060, etc) and a \u0060deprecation\u0060 object that names them. The examples in this reference leave them out. After 2027-02-16, \u0060error_details\u0060 is the only error payload. For every code, see https://docs.apollo.io/reference/error-codes.",
+            "$ref": "#/components/schemas/ErrorDetails"
+          },
+          "message": {
+            "type": "string",
+            "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
+            "deprecated": true
           }
         }
       },
@@ -39119,6 +39656,38 @@
           }
         }
       },
+      "GetWebsiteVisitorDomainAggregates200ResponseDomainAggregatesItem": {
+        "type": "object",
+        "properties": {
+          "domain": {
+            "type": "string",
+            "description": "The tracked domain the aggregates are for."
+          },
+          "total_visits": {
+            "type": "integer",
+            "description": "Visit count for the requested range when it is under 90 days, or the total from the latest stored summary otherwise. For short ranges, visits to other tracked domains on the same day can be included in the total."
+          },
+          "unique_visitors": {
+            "type": "integer",
+            "description": "Distinct visitor count for the requested range when it is under 90 days, or the count from the latest stored summary otherwise. For short ranges with visits to multiple tracked domains, this count can come from another domain."
+          },
+          "aggregates": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GetWebsiteVisitorDomainAggregates200ResponseDomainAggregatesItemAggregatesItem"
+            },
+            "description": "Daily counts for the requested range when it is under 90 days. Otherwise, the weekly series from the latest stored summary, without filtering to the requested dates. For short ranges with visits to multiple tracked domains, the daily series can come from another domain."
+          },
+          "top_paths": {
+            "maxItems": 5,
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GetWebsiteVisitorDomainAggregates200ResponseDomainAggregatesItemTopPathsItem"
+            },
+            "description": "Up to 5 visited pages, ordered by visit count. Uses the requested dates for ranges under 90 days, or the latest stored summary otherwise."
+          }
+        }
+      },
       "SyncReportRequestMetricsItem": {
         "required": [
           "value",
@@ -46420,6 +46989,33 @@
           }
         }
       },
+      "GetWebsiteVisitorDomainAggregates200ResponseDomainAggregatesItemAggregatesItem": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "description": "The date (for daily series) or week start date (for weekly series), in \u003Ccode\u003EYYYY-MM-DD\u003C/code\u003E format.",
+            "format": "date"
+          },
+          "count": {
+            "type": "integer",
+            "description": "Number of visits recorded for that period."
+          }
+        }
+      },
+      "GetWebsiteVisitorDomainAggregates200ResponseDomainAggregatesItemTopPathsItem": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "The configured page label, or the visited page URL when no label is configured."
+          },
+          "total_visits": {
+            "type": "integer",
+            "description": "Number of visits to that path."
+          }
+        }
+      },
       "SyncReportRequestSortsItemMetric": {
         "type": "object",
         "properties": {
@@ -51609,6 +52205,10 @@
     {
       "name": "Analytics",
       "description": "Query saved analytics reports."
+    },
+    {
+      "name": "Website Visitors",
+      "description": "Retrieve first-party website visitor analytics for the domains your team tracks."
     },
     {
       "name": "Fields",

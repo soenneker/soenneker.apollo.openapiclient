@@ -36,6 +36,7 @@ using Soenneker.Apollo.OpenApiClient.Typed_custom_fields;
 using Soenneker.Apollo.OpenApiClient.Usage_stats;
 using Soenneker.Apollo.OpenApiClient.Users;
 using Soenneker.Apollo.OpenApiClient.Webhook_result;
+using Soenneker.Apollo.OpenApiClient.Website_visitors;
 using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
@@ -198,6 +199,11 @@ namespace Soenneker.Apollo.OpenApiClient
         public global::Soenneker.Apollo.OpenApiClient.Webhook_result.Webhook_resultRequestBuilder Webhook_result
         {
             get => new global::Soenneker.Apollo.OpenApiClient.Webhook_result.Webhook_resultRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The website_visitors property</summary>
+        public global::Soenneker.Apollo.OpenApiClient.Website_visitors.Website_visitorsRequestBuilder Website_visitors
+        {
+            get => new global::Soenneker.Apollo.OpenApiClient.Website_visitors.Website_visitorsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Apollo.OpenApiClient.ApolloOpenApiClient"/> and sets the default values.
