@@ -23062,8 +23062,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "Do not pass \u0027webhook_url\u0027 with poll_only=true",
-            "deprecated": true
+            "deprecated": true,
+            "example": "Do not pass \u0027webhook_url\u0027 with poll_only=true"
           },
           "error_details": {
             "$ref": "#/components/schemas/PeopleEnrichment400ResponseErrorDetails"
@@ -26792,8 +26792,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/people/match is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/people/match is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -26816,8 +26816,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/people/bulk_match is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/people/bulk_match is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -26840,14 +26840,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/organizations/enrich. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/organizations/enrich. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -26871,8 +26871,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/organizations/enrich is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/organizations/enrich is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -26895,14 +26895,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/organizations/bulk_enrich. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/organizations/bulk_enrich. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -26920,8 +26920,8 @@
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "UNKNOWN_ERROR",
-            "deprecated": true
+            "deprecated": true,
+            "example": "UNKNOWN_ERROR"
           },
           "error_message": {
             "type": "string",
@@ -26939,8 +26939,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/organizations/bulk_enrich is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/organizations/bulk_enrich is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -26963,14 +26963,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/mixed_people/api_search. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/mixed_people/api_search. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -26984,8 +26984,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "Invalid search parameters provided.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "Invalid search parameters provided."
           }
         }
       },
@@ -26999,8 +26999,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/mixed_people/api_search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/mixed_people/api_search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27023,8 +27023,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This endpoint is only available to Apollo users on paid plans.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This endpoint is only available to Apollo users on paid plans."
           }
         }
       },
@@ -27038,8 +27038,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/mixed_companies/search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/mixed_companies/search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27062,8 +27062,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "Parameters misconfigured. organization_id is not a valid ID",
-            "deprecated": true
+            "deprecated": true,
+            "example": "Parameters misconfigured. organization_id is not a valid ID"
           }
         }
       },
@@ -27077,8 +27077,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/organizations/{organization_id}/job_postings is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/organizations/{organization_id}/job_postings is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27101,14 +27101,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/accounts/create. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/accounts/create. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -27122,8 +27122,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "Please specify at least a name or domain.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "Please specify at least a name or domain."
           }
         }
       },
@@ -27137,8 +27137,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/accounts is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/accounts is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27161,14 +27161,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/accounts/update. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/accounts/update. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -27182,8 +27182,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/accounts/{account_id} is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/accounts/{account_id} is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27224,8 +27224,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This endpoint is only available to Apollo users on paid plans.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This endpoint is only available to Apollo users on paid plans."
           }
         }
       },
@@ -27239,8 +27239,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/accounts/search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/accounts/search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27263,8 +27263,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "Please provide an array of account attributes in the \u0022accounts\u0022 parameter.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "Please provide an array of account attributes in the \u0022accounts\u0022 parameter."
           }
         }
       },
@@ -27278,8 +27278,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/accounts/bulk_create is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/accounts/bulk_create is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27302,14 +27302,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/accounts/bulk_update. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/accounts/bulk_update. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -27323,8 +27323,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "Async processing is not permitted.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "Async processing is not permitted."
           }
         }
       },
@@ -27338,8 +27338,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/accounts/bulk_update is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/accounts/bulk_update is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27362,14 +27362,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/users/search. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/users/search. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -27383,8 +27383,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/accounts/update_owners is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/accounts/update_owners is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27407,14 +27407,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/account_stages/index. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/account_stages/index. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -27428,8 +27428,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/account_stages is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/account_stages is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27452,8 +27452,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/contacts is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/contacts is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27476,8 +27476,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/contacts/{contact_id} is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/contacts/{contact_id} is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27500,14 +27500,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/contacts/{contact_id}. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/contacts/{contact_id}. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -27521,8 +27521,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "Oops! This contact does not exist in Apollo.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "Oops! This contact does not exist in Apollo."
           }
         }
       },
@@ -27536,8 +27536,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/contacts/{contact_id} is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/contacts/{contact_id} is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27584,8 +27584,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "No contact with this ID exists in your workspace.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "No contact with this ID exists in your workspace."
           }
         },
         "description": "Returned when the ID doesn\u0027t belong to a contact in your workspace, or the contact has been deleted."
@@ -27754,8 +27754,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/contacts/{contact_id}/opportunities is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/contacts/{contact_id}/opportunities is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27778,8 +27778,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This endpoint is only available to Apollo users on paid plans.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This endpoint is only available to Apollo users on paid plans."
           }
         }
       },
@@ -27793,8 +27793,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/contacts/search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/contacts/search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27817,8 +27817,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "Required parameter \u0027contact_ids\u0027 missing",
-            "deprecated": true
+            "deprecated": true,
+            "example": "Required parameter \u0027contact_ids\u0027 missing"
           }
         }
       },
@@ -27832,8 +27832,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/contacts/update_stages is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/contacts/update_stages is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27856,8 +27856,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "Required parameter \u0027contact_ids\u0027 missing",
-            "deprecated": true
+            "deprecated": true,
+            "example": "Required parameter \u0027contact_ids\u0027 missing"
           }
         }
       },
@@ -27871,8 +27871,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/contacts/update_owners is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/contacts/update_owners is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27895,8 +27895,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "Please provide an array of contact attributes in the \u0022contact_attributes\u0022 parameter.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "Please provide an array of contact attributes in the \u0022contact_attributes\u0022 parameter."
           }
         }
       },
@@ -27910,8 +27910,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/contacts/bulk_create is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/contacts/bulk_create is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27934,8 +27934,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/contacts/bulk_update is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/contacts/bulk_update is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -27961,14 +27961,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/contact_stages/index. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/contact_stages/index. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -27982,8 +27982,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/contact_stages is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/contact_stages is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28006,14 +28006,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/emailer_schedules/index. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/emailer_schedules/index. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -28027,8 +28027,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/emailer_schedules is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/emailer_schedules is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28051,14 +28051,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access deals/api/v1/opportunities/create. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access deals/api/v1/opportunities/create. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -28072,8 +28072,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/opportunities is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/opportunities is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28096,8 +28096,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/opportunities/search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/opportunities/search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28120,14 +28120,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access deals/api/v1/opportunities/show. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access deals/api/v1/opportunities/show. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -28141,8 +28141,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/opportunities/{opportunity_id} is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/opportunities/{opportunity_id} is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28165,14 +28165,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access deals/api/v1/opportunities/update. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access deals/api/v1/opportunities/update. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -28186,8 +28186,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "Opportunity does not exist.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "Opportunity does not exist."
           }
         }
       },
@@ -28201,8 +28201,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/opportunities/{opportunity_id} is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/opportunities/{opportunity_id} is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28225,14 +28225,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access deals/api/v1/opportunity_stages/index. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access deals/api/v1/opportunity_stages/index. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -28246,8 +28246,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/opportunity_stages is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/opportunity_stages is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28270,8 +28270,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/emailer_campaigns/search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/emailer_campaigns/search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28313,8 +28313,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/emailer_campaigns/{sequence_id}/add_contact_ids is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/emailer_campaigns/{sequence_id}/add_contact_ids is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28337,14 +28337,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/emailer_campaigns/remove_or_stop_contact_ids. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/emailer_campaigns/remove_or_stop_contact_ids. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -28358,8 +28358,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/emailer_campaigns/remove_or_stop_contact_ids is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/emailer_campaigns/remove_or_stop_contact_ids is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28382,14 +28382,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/sequences/create. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/sequences/create. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -28403,8 +28403,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "You do not have the permission to create sequences.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "You do not have the permission to create sequences."
           }
         }
       },
@@ -28440,8 +28440,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "Please make sure your template has a non-empty body before turning it on.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "Please make sure your template has a non-empty body before turning it on."
           }
         }
       },
@@ -28455,8 +28455,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "We are already processing the request for your sequence",
-            "deprecated": true
+            "deprecated": true,
+            "example": "We are already processing the request for your sequence"
           }
         }
       },
@@ -28479,14 +28479,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/tasks. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/tasks. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -28537,14 +28537,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/tasks/bulk_create. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/tasks/bulk_create. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -28572,8 +28572,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/tasks/bulk_create is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/tasks/bulk_create is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28596,14 +28596,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/tasks/show. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/tasks/show. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -28631,8 +28631,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/tasks/show is 200 times per minute. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/tasks/show is 200 times per minute. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28646,8 +28646,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This task belongs to another user. You do not have permissions to modify other people\u0027s tasks.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This task belongs to another user. You do not have permissions to modify other people\u0027s tasks."
           }
         }
       },
@@ -28661,14 +28661,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/tasks/update. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/tasks/update. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -28696,8 +28696,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/tasks/update is 200 times per minute. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/tasks/update is 200 times per minute. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28720,14 +28720,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/tasks/complete. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/tasks/complete. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -28755,8 +28755,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/tasks/complete is 200 times per minute. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/tasks/complete is 200 times per minute. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28779,14 +28779,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/tasks/skip. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/tasks/skip. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -28814,8 +28814,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/tasks/skip is 200 times per minute. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/tasks/skip is 200 times per minute. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28838,8 +28838,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/tasks/search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/tasks/search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28881,8 +28881,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/emailer_messages/create is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/emailer_messages/create is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28924,8 +28924,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/emailer_messages/send_now is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/emailer_messages/send_now is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -28949,14 +28949,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/emailer_messages/get_content. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/emailer_messages/get_content. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -28984,8 +28984,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/emailer_messages/get_content is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/emailer_messages/get_content is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -29008,8 +29008,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "Missing required parameter: id",
-            "deprecated": true
+            "deprecated": true,
+            "example": "Missing required parameter: id"
           }
         }
       },
@@ -29023,8 +29023,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/emailer_messages/email_send_status is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/emailer_messages/email_send_status is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -29047,8 +29047,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/users/search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/users/search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -29080,14 +29080,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/email_accounts/index. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/email_accounts/index. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -29101,8 +29101,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/email_accounts is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/email_accounts is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -29131,14 +29131,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/labels/index. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/labels/index. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -29152,8 +29152,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/labels is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/labels is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -29410,14 +29410,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/fields/index. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/fields/index. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -29431,8 +29431,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of API calls allowed for api/v1/fields is 600 times per hour. To change your rate limit, upgrade your Apollo plan at https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of API calls allowed for api/v1/fields is 600 times per hour. To change your rate limit, upgrade your Apollo plan at https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -29455,14 +29455,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/fields. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/fields. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -29485,14 +29485,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/fields/update. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/fields/update. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -29506,8 +29506,8 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "Field name with prefix \u0027powerup_\u0027 is not allowed. Please use another name.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "Field name with prefix \u0027powerup_\u0027 is not allowed. Please use another name."
           }
         }
       },
@@ -29521,8 +29521,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of API calls allowed for api/v1/fields is 600 times per hour. To change your rate limit, upgrade your Apollo plan at https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of API calls allowed for api/v1/fields is 600 times per hour. To change your rate limit, upgrade your Apollo plan at https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -29545,14 +29545,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/typed_custom_fields/index. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/typed_custom_fields/index. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -29566,8 +29566,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/typed_custom_fields is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/typed_custom_fields is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -29694,8 +29694,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/emailer_messages/search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/emailer_messages/search is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -29772,8 +29772,8 @@
               "integer"
             ],
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": 10,
-            "deprecated": true
+            "deprecated": true,
+            "example": 10
           },
           "error_details": {
             "description": "Machine-readable detail for an error that uses the new format. Read \u0060error_details.code\u0060 to handle the error. Until 2027-02-16, most of these errors also return deprecated root-level fields (\u0060error\u0060, \u0060error_code\u0060, \u0060message\u0060, etc) and a \u0060deprecation\u0060 object that names them. The examples in this reference leave them out. After 2027-02-16, \u0060error_details\u0060 is the only error payload. For every code, see https://docs.apollo.io/reference/error-codes.",
@@ -29848,8 +29848,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/usage_stats/api_usage_stats is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/usage_stats/api_usage_stats is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -29918,14 +29918,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/emailer_campaigns/activity_feed. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/emailer_campaigns/activity_feed. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -29939,8 +29939,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/emailer_campaigns/activity_feed is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/emailer_campaigns/activity_feed is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -29964,14 +29964,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/emailer_campaigns/approve. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/emailer_campaigns/approve. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -29999,8 +29999,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/emailer_campaigns/approve is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/emailer_campaigns/approve is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -30024,14 +30024,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/emailer_campaigns/abort. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/emailer_campaigns/abort. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -30059,8 +30059,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/emailer_campaigns/abort is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/emailer_campaigns/abort is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -30084,14 +30084,14 @@
           "error": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "This API key is not authorized to access api/v1/emailer_campaigns/archive. Request an API key from your administrator that includes this endpoint in its configured scope.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "This API key is not authorized to access api/v1/emailer_campaigns/archive. Request an API key from your administrator that includes this endpoint in its configured scope."
           },
           "error_code": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "API_INACCESSIBLE",
-            "deprecated": true
+            "deprecated": true,
+            "example": "API_INACCESSIBLE"
           }
         }
       },
@@ -30105,8 +30105,8 @@
           "message": {
             "type": "string",
             "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-            "example": "The maximum number of api calls allowed for api/v1/emailer_campaigns/archive is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade.",
-            "deprecated": true
+            "deprecated": true,
+            "example": "The maximum number of api calls allowed for api/v1/emailer_campaigns/archive is 600 times per hour. Please upgrade your plan from https://app.apollo.io/#/settings/plans/upgrade."
           }
         }
       },
@@ -50372,8 +50372,8 @@
         ],
         "type": "string",
         "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-        "example": "invalid_request_id",
         "deprecated": true,
+        "example": "invalid_request_id",
         "x-ms-enum": {
           "name": "InvalidRequestIdErrorCode",
           "modelAsString": false,
@@ -50392,8 +50392,8 @@
         ],
         "type": "string",
         "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-        "example": "result_pending",
         "deprecated": true,
+        "example": "result_pending",
         "x-ms-enum": {
           "name": "PollWebhookResult404ResponseErrorCode",
           "modelAsString": false,
@@ -50415,8 +50415,8 @@
         ],
         "type": "string",
         "description": "Legacy error field. Removed on 2027-02-16, after which \u0060error_details\u0060 is the only error payload.",
-        "example": "request_id_expired",
         "deprecated": true,
+        "example": "request_id_expired",
         "x-ms-enum": {
           "name": "RequestIdExpiredErrorCode",
           "modelAsString": false,
